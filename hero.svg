@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" role="img" aria-label="Hafsa's profile drawn as a request flowing through a system: visitor, gateway, and three services for RAG, inference and backend">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .t  { fill: #e6edf3; }
+    .m  { fill: #8b949e; }
+    .box { fill: #161b22; stroke: #30363d; stroke-width: 1.2; }
+    .wire { fill: none; stroke: #30363d; stroke-width: 1.5; stroke-dasharray: 4 5; animation: flow 1.2s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -18; } }
+    .glow { animation: glow 2.4s ease-in-out infinite; }
+    @keyframes glow { 0%,100% { stroke-opacity: .35; } 50% { stroke-opacity: 1; } }
+    .blink { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .log { opacity: 0; animation: log 9s infinite; }
+    .l2 { animation-delay: 3s; } .l3 { animation-delay: 6s; }
+    @keyframes log { 0% { opacity: 0; } 3% { opacity: 1; } 29% { opacity: 1; } 31% { opacity: 0; } 100% { opacity: 0; } }
+  </style>
+
+  <rect x="0.5" y="0.5" width="859" height="329" rx="12" fill="#0d1117" stroke="#30363d"/>
+
+  <!-- window chrome -->
+  <circle cx="22" cy="20" r="5" fill="#f85149"/><circle cx="40" cy="20" r="5" fill="#d29922"/><circle cx="58" cy="20" r="5" fill="#3fb950"/>
+  <text x="430" y="24" text-anchor="middle" class="mono m" font-size="12">hafsa12310 · request trace</text>
+
+  <!-- wires -->
+  <path id="p0" class="wire" d="M190,170 L285,170"/>
+  <path id="p1" class="wire" d="M505,170 C545,170 545,82 600,82"/>
+  <path id="p2" class="wire" d="M505,170 L600,170"/>
+  <path id="p3" class="wire" d="M505,170 C545,170 545,258 600,258"/>
+
+  <!-- visitor -->
+  <rect x="30" y="135" width="160" height="70" rx="8" class="box"/>
+  <text x="46" y="162" class="mono" font-size="13" fill="#58a6ff">GET /hafsa</text>
+  <text x="46" y="184" class="sans m" font-size="12">you, reading this</text>
+
+  <!-- gateway (Hafsa) -->
+  <rect x="285" y="110" width="220" height="120" rx="10" fill="#161b22" stroke="#58a6ff" stroke-width="1.6" class="glow"/>
+  <text x="305" y="140" class="mono m" font-size="11">// gateway</text>
+  <text x="305" y="168" class="sans t" font-size="22" font-weight="700">Hafsa</text>
+  <text x="305" y="191" class="sans m" font-size="12.5">software engineer</text>
+  <text x="305" y="211" class="sans" font-size="12.5" fill="#58a6ff">AI × infrastructure</text>
+
+  <!-- services -->
+  <g>
+    <rect x="600" y="47" width="230" height="70" rx="8" class="box"/>
+    <circle cx="618" cy="70" r="4.5" fill="#bc8cff"/>
+    <text x="632" y="74" class="mono t" font-size="13">rag-service</text>
+    <text x="618" y="98" class="sans m" font-size="12">retrieval · agents · evaluation</text>
+  </g>
+  <g>
+    <rect x="600" y="135" width="230" height="70" rx="8" class="box"/>
+    <circle cx="618" cy="158" r="4.5" fill="#3fb950"/>
+    <text x="632" y="162" class="mono t" font-size="13">inference</text>
+    <text x="618" y="186" class="sans m" font-size="12">serving · autoscaling · queues</text>
+  </g>
+  <g>
+    <rect x="600" y="223" width="230" height="70" rx="8" class="box"/>
+    <circle cx="618" cy="246" r="4.5" fill="#d29922"/>
+    <text x="632" y="250" class="mono t" font-size="13">backend-core</text>
+    <text x="618" y="274" class="sans m" font-size="12">APIs · pipelines · cloud</text>
+  </g>
+
+  <!-- packets: visitor -> gateway, then fan out to each service in turn -->
+  <circle r="4" fill="#58a6ff"><animateMotion dur="9s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.1;1" calcMode="linear"><mpath href="#p0"/></animateMotion><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.1;0.101;1" dur="9s" repeatCount="indefinite"/></circle>
+  <circle r="4" fill="#bc8cff" opacity="0"><animateMotion dur="9s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.1;0.22;1" calcMode="linear"><mpath href="#p1"/></animateMotion><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1;0.101;0.22;0.221;1" dur="9s" repeatCount="indefinite"/></circle>
+
+  <circle r="4" fill="#58a6ff" opacity="0"><animateMotion dur="9s" begin="3s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.1;1" calcMode="linear"><mpath href="#p0"/></animateMotion><animate attributeName="opacity" begin="3s" values="1;1;0;0" keyTimes="0;0.1;0.101;1" dur="9s" repeatCount="indefinite"/></circle>
+  <circle r="4" fill="#3fb950" opacity="0"><animateMotion dur="9s" begin="3s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.1;0.22;1" calcMode="linear"><mpath href="#p2"/></animateMotion><animate attributeName="opacity" begin="3s" values="0;0;1;1;0;0" keyTimes="0;0.1;0.101;0.22;0.221;1" dur="9s" repeatCount="indefinite"/></circle>
+
+  <circle r="4" fill="#58a6ff" opacity="0"><animateMotion dur="9s" begin="6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.1;1" calcMode="linear"><mpath href="#p0"/></animateMotion><animate attributeName="opacity" begin="6s" values="1;1;0;0" keyTimes="0;0.1;0.101;1" dur="9s" repeatCount="indefinite"/></circle>
+  <circle r="4" fill="#d29922" opacity="0"><animateMotion dur="9s" begin="6s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.1;0.22;1" calcMode="linear"><mpath href="#p3"/></animateMotion><animate attributeName="opacity" begin="6s" values="0;0;1;1;0;0" keyTimes="0;0.1;0.101;0.22;0.221;1" dur="9s" repeatCount="indefinite"/></circle>
+
+  <!-- rotating log line -->
+  <text x="30" y="312" class="mono m" font-size="12">$ tail -f access.log</text>
+  <g class="mono" font-size="12">
+    <text x="190" y="312" class="log"><tspan fill="#3fb950">200 OK</tspan><tspan fill="#8b949e">  route=rag-service   · grounded answer, citations attached</tspan></text>
+    <text x="190" y="312" class="log l2"><tspan fill="#3fb950">200 OK</tspan><tspan fill="#8b949e">  route=inference     · scaled 2 → 4 workers before the spike</tspan></text>
+    <text x="190" y="312" class="log l3"><tspan fill="#3fb950">200 OK</tspan><tspan fill="#8b949e">  route=backend-core  · idempotent, retried safely</tspan></text>
+  </g>
+  <rect x="808" y="302" width="8" height="13" fill="#8b949e" class="blink"/>
+</svg>
