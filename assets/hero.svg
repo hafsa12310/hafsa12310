@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="342" viewBox="0 0 860 342" role="img" aria-label="Hafsa's profile as a request trace: visitor to gateway to RAG, inference and backend services">
+  <style>
+    :root { --bg:#0d1117; --panel:#161b22; --line:#30363d; --soft:#21262d; --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; }
+    @media (prefers-color-scheme: light) {
+      :root { --bg:#ffffff; --panel:#f6f8fa; --line:#d0d7de; --soft:#eaeef2; --text:#1f2328; --muted:#656d76; --accent:#0969da; }
+    }
+    .bg { fill: var(--bg); stroke: var(--line); }
+    .panel { fill: var(--panel); stroke: var(--line); }
+    .rule { stroke: var(--soft); }
+    .t { fill: var(--text); } .m { fill: var(--muted); } .a { fill: var(--accent); }
+    .dot { fill: var(--line); }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .wire { fill: none; stroke: var(--line); stroke-width: 1.5; stroke-dasharray: 4 5; animation: flow 1.2s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -18; } }
+    .core { fill: var(--panel); stroke: var(--accent); stroke-width: 1.4; animation: glow 2.4s ease-in-out infinite; }
+    @keyframes glow { 0%,100% { stroke-opacity: .35; } 50% { stroke-opacity: 1; } }
+    .blink { fill: var(--muted); animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .log { opacity: 0; animation: log 9s infinite; }
+    .l2 { animation-delay: 3s; } .l3 { animation-delay: 6s; }
+    @keyframes log { 0% { opacity: 0; } 3% { opacity: 1; } 29% { opacity: 1; } 31% { opacity: 0; } 100% { opacity: 0; } }
+  </style>
+  <rect x="0.5" y="0.5" width="859" height="341" rx="12" class="bg"/>
+  <circle cx="22" cy="20" r="5" class="dot"/><circle cx="40" cy="20" r="5" class="dot"/><circle cx="58" cy="20" r="5" class="dot"/>
+  <text x="430" y="24" text-anchor="middle" class="mono m" font-size="12">hafsa12310 · request trace</text>
+  <line x1="0" y1="40" x2="860" y2="40" class="rule"/>
+  <g transform="translate(0,8)">
+  <path id="p0" class="wire" d="M190,170 L285,170"/>
+  <path id="p1" class="wire" d="M505,170 C545,170 545,82 600,82"/>
+  <path id="p2" class="wire" d="M505,170 L600,170"/>
+  <path id="p3" class="wire" d="M505,170 C545,170 545,258 600,258"/>
+  <rect x="30" y="135" width="160" height="70" rx="8" class="panel"/>
+  <text x="46" y="162" class="mono a" font-size="13">GET /hafsa</text>
+  <text x="46" y="184" class="sans m" font-size="12">you, reading this</text>
+  <rect x="285" y="110" width="220" height="120" rx="10" class="core"/>
+  <text x="305" y="140" class="mono m" font-size="11">// gateway</text>
+  <text x="305" y="168" class="sans t" font-size="22" font-weight="700">Hafsa</text>
+  <text x="305" y="191" class="sans m" font-size="12.5">software engineer</text>
+  <text x="305" y="211" class="sans a" font-size="12.5">AI × infrastructure</text>
+  <rect x="600" y="47" width="230" height="70" rx="8" class="panel"/>
+  <circle cx="618" cy="70" r="3.5" class="a"/>
+  <text x="630" y="74" class="mono t" font-size="13">rag-service</text>
+  <text x="618" y="98" class="sans m" font-size="12">retrieval · agents · evaluation</text>
+  <rect x="600" y="135" width="230" height="70" rx="8" class="panel"/>
+  <circle cx="618" cy="158" r="3.5" class="a"/>
+  <text x="630" y="162" class="mono t" font-size="13">inference</text>
+  <text x="618" y="186" class="sans m" font-size="12">serving · autoscaling · queues</text>
+  <rect x="600" y="223" width="230" height="70" rx="8" class="panel"/>
+  <circle cx="618" cy="246" r="3.5" class="a"/>
+  <text x="630" y="250" class="mono t" font-size="13">backend-core</text>
+  <text x="618" y="274" class="sans m" font-size="12">APIs · pipelines · cloud</text>
+  <circle r="4" class="a" opacity="0"><animateMotion dur="9s" begin="0s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.1;1" calcMode="linear"><mpath href="#p0"/></animateMotion><animate attributeName="opacity" begin="0s" values="1;1;0;0" keyTimes="0;0.1;0.101;1" dur="9s" repeatCount="indefinite"/></circle>
+  <circle r="4" class="a" opacity="0"><animateMotion dur="9s" begin="0s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.1;0.22;1" calcMode="linear"><mpath href="#p1"/></animateMotion><animate attributeName="opacity" begin="0s" values="0;0;1;1;0;0" keyTimes="0;0.1;0.101;0.22;0.221;1" dur="9s" repeatCount="indefinite"/></circle>
+  <circle r="4" class="a" opacity="0"><animateMotion dur="9s" begin="3s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.1;1" calcMode="linear"><mpath href="#p0"/></animateMotion><animate attributeName="opacity" begin="3s" values="1;1;0;0" keyTimes="0;0.1;0.101;1" dur="9s" repeatCount="indefinite"/></circle>
+  <circle r="4" class="a" opacity="0"><animateMotion dur="9s" begin="3s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.1;0.22;1" calcMode="linear"><mpath href="#p2"/></animateMotion><animate attributeName="opacity" begin="3s" values="0;0;1;1;0;0" keyTimes="0;0.1;0.101;0.22;0.221;1" dur="9s" repeatCount="indefinite"/></circle>
+  <circle r="4" class="a" opacity="0"><animateMotion dur="9s" begin="6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.1;1" calcMode="linear"><mpath href="#p0"/></animateMotion><animate attributeName="opacity" begin="6s" values="1;1;0;0" keyTimes="0;0.1;0.101;1" dur="9s" repeatCount="indefinite"/></circle>
+  <circle r="4" class="a" opacity="0"><animateMotion dur="9s" begin="6s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.1;0.22;1" calcMode="linear"><mpath href="#p3"/></animateMotion><animate attributeName="opacity" begin="6s" values="0;0;1;1;0;0" keyTimes="0;0.1;0.101;0.22;0.221;1" dur="9s" repeatCount="indefinite"/></circle>
+  <text x="30" y="312" class="mono m" font-size="12">$ tail -f access.log</text>
+  <text x="190" y="312" class="mono" font-size="12" opacity="0"><tspan class="a">200 OK</tspan><tspan class="m">  route=rag-service    grounded answer, sources attached</tspan><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.3;0.32;1" dur="9s" begin="0s" repeatCount="indefinite"/></text>
+  <text x="190" y="312" class="mono" font-size="12" opacity="0"><tspan class="a">200 OK</tspan><tspan class="m">  route=inference      scaled 2 → 4 workers before the spike</tspan><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.3;0.32;1" dur="9s" begin="3s" repeatCount="indefinite"/></text>
+  <text x="190" y="312" class="mono" font-size="12" opacity="0"><tspan class="a">200 OK</tspan><tspan class="m">  route=backend-core   idempotent, retried safely</tspan><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.3;0.32;1" dur="9s" begin="6s" repeatCount="indefinite"/></text>
+  <rect x="808" y="302" width="8" height="13" class="blink"/>
+  </g>
+</svg>

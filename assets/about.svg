@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="232" viewBox="0 0 860 232" role="img" aria-label="What I do: engineer the layer between AI models and production. What I build: AI agents, RAG pipelines, model-serving infrastructure, real-time backends. What I ship: fintech systems built for correctness and uptime, AI that is measured and evaluated before it ships, production APIs, agents and pipelines.">
+  <style>
+    :root { --bg:#0d1117; --panel:#161b22; --line:#30363d; --soft:#21262d; --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; }
+    @media (prefers-color-scheme: light) {
+      :root { --bg:#ffffff; --panel:#f6f8fa; --line:#d0d7de; --soft:#eaeef2; --text:#1f2328; --muted:#656d76; --accent:#0969da; }
+    }
+    .bg { fill: var(--bg); stroke: var(--line); }
+    .panel { fill: var(--panel); stroke: var(--line); }
+    .rule { stroke: var(--soft); }
+    .t { fill: var(--text); } .m { fill: var(--muted); } .a { fill: var(--accent); }
+    .dot { fill: var(--line); }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .pop { animation: pop .45s ease-out both; }
+    @keyframes pop { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: none; } }
+  </style>
+  <rect x="0.5" y="0.5" width="859" height="231" rx="12" class="bg"/>
+  <circle cx="22" cy="20" r="5" class="dot"/><circle cx="40" cy="20" r="5" class="dot"/><circle cx="58" cy="20" r="5" class="dot"/>
+  <text x="430" y="24" text-anchor="middle" class="mono m" font-size="12">about.md</text>
+  <line x1="0" y1="40" x2="860" y2="40" class="rule"/>
+  <g class="pop" style="animation-delay:0.00s">
+  <text x="30" y="74" class="mono a" font-size="12.5">// what I do</text>
+  <text x="30" y="102" class="sans t" font-size="14">I engineer the layer between AI</text>
+  <text x="30" y="123" class="sans t" font-size="14">models and production: the code</text>
+  <text x="30" y="144" class="sans t" font-size="14">that makes LLMs reliable, fast</text>
+  <text x="30" y="165" class="sans t" font-size="14">and safe to depend on.</text>
+  </g>
+  <g class="pop" style="animation-delay:0.15s">
+  <text x="300" y="74" class="mono a" font-size="12.5">// what I build</text>
+  <text x="300" y="102" class="mono m" font-size="13">›</text>
+  <text x="316" y="102" class="sans t" font-size="14">AI agents and workflows</text>
+  <text x="300" y="125" class="mono m" font-size="13">›</text>
+  <text x="316" y="125" class="sans t" font-size="14">RAG pipelines</text>
+  <text x="300" y="148" class="mono m" font-size="13">›</text>
+  <text x="316" y="148" class="sans t" font-size="14">Model-serving infrastructure</text>
+  <text x="300" y="171" class="mono m" font-size="13">›</text>
+  <text x="316" y="171" class="sans t" font-size="14">Real-time backends and APIs</text>
+  </g>
+  <g class="pop" style="animation-delay:0.30s">
+  <text x="570" y="74" class="mono a" font-size="12.5">// what I ship</text>
+  <text x="570" y="102" class="mono m" font-size="13">›</text>
+  <text x="586" y="102" class="sans t" font-size="14">Fintech systems built for</text>
+  <text x="586" y="121" class="sans t" font-size="14">correctness and uptime</text>
+  <text x="570" y="144" class="mono m" font-size="13">›</text>
+  <text x="586" y="144" class="sans t" font-size="14">AI that's measured and</text>
+  <text x="586" y="163" class="sans t" font-size="14">evaluated before it ships</text>
+  <text x="570" y="186" class="mono m" font-size="13">›</text>
+  <text x="586" y="186" class="sans t" font-size="14">Production APIs, agents</text>
+  <text x="586" y="205" class="sans t" font-size="14">and pipelines</text>
+  </g>
+  <line x1="282" y1="60" x2="282" y2="212" class="rule" stroke-width="1"/>
+  <line x1="552" y1="60" x2="552" y2="212" class="rule" stroke-width="1"/>
+</svg>
