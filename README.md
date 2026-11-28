@@ -17,7 +17,7 @@ Software engineer working at the intersection of **AI and infrastructure**.
 <br>
 
 <p align="center">
-  <img src="./assets/stack.svg" alt="Tech stack: TypeScript, JavaScript, Python, Node.js, NestJS, Express, React, Next.js, Flutter, MongoDB, AWS; AI: Anthropic, LangChain, Hugging Face, Ollama; practices: RAG, AI agents, model serving, evaluation, REST APIs, real-time data" width="100%" />
+  <img src="./assets/stack.svg?v=2" alt="Tech stack: TypeScript, JavaScript, Python, Node.js, NestJS, Express, React, Next.js, Flutter, MongoDB, AWS; AI: Anthropic, LangChain, Hugging Face, Ollama; practices: RAG, AI agents, model serving, evaluation, REST APIs, real-time data" width="100%" />
 </p>
 
 <br>
