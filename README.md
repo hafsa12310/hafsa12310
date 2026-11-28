@@ -27,7 +27,7 @@ Software engineer working at the intersection of **AI and infrastructure**.
 Open to conversations about AI systems, backend engineering and collaborations.
 
 <p>
-  <a href="https:/www.linkedin.com/in/syedahafsaanis/"><img src="./assets/contact-linkedin.svg" alt="LinkedIn" width="300" /></a>
+      <a href="https://www.linkedin.com/in/syedahafsaanis/"><img src="./assets/contact-linkedin.svg" alt="LinkedIn" width="300" /></a>
   &nbsp;
   <a href="mailto:hafsa.172001@gmail.com"><img src="./assets/contact-email.svg" alt="Email" width="300" /></a>
 </p>
